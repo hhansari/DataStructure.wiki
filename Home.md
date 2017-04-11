@@ -1,5 +1,5 @@
 ###  Introduction
-           
+           some thing
 ###  Programming Strategies
 
 2.1 Objects and ADTs
